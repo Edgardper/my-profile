@@ -1,0 +1,106 @@
+/* --- BASE & COULEURS --- */
+body {
+  background-color: rgb(10, 10, 10); /* Fond sombre */
+  color: rgb(232, 228, 220);        /* Texte clair */
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* --- NAVIGATION --- */
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 50px;
+  border-bottom: 1px solid rgb(31, 31, 31);
+}
+
+.nav-logo {
+  color: #c9a84c; /* Couleur Or */
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+nav a {
+  color: rgb(122, 122, 122); /* Gris moyen */
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 14px;
+}
+
+/* --- TITRES --- */
+h1 {
+  font-size: 80px;
+  font-weight: bold;
+  line-height: 0.9;
+  margin: 0;
+}
+
+h2 {
+  color: #c9a84c;
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin-bottom: 30px;
+}
+
+/* --- SECTIONS --- */
+.hero {
+  padding: 100px 50px;
+  border-bottom: 1px solid rgb(31, 31, 31);
+}
+
+.gold {
+  color: #c9a84c;
+}
+
+.tagline {
+  color: rgb(122, 122, 122);
+  font-weight: 300;
+  margin-bottom: 40px;
+}
+
+/* --- BOUTONS & ÉLÉMENTS --- */
+.btn {
+  color: #c9a84c;
+  border: 1px solid #c9a84c;
+  padding: 12px 25px;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.section {
+  padding: 60px 50px;
+  border-bottom: 1px solid rgb(31, 31, 31);
+}
+
+.item {
+  margin-bottom: 30px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid rgb(30, 30, 30);
+}
+
+.date {
+  color: #c9a84c;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+/* --- MISE EN PAGE GRILLE --- */
+.skills-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+}
+
+.skill-block {
+  background-color: rgb(17, 17, 17);
+  padding: 20px;
+}
+
+/* --- RESPONSIVE (MOBILE) --- */
+@media (max-width: 768px) {
+  h1 { font-size: 50px; }
+  .skills-grid { grid-template-columns: 1fr; }
+  nav { padding: 20px; }
+}
